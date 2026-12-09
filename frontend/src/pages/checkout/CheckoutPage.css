@@ -213,3 +213,17 @@
 .quantity-input {
   width: 30px;
 }
+
+.navigate-home-button {
+  background-color: rgb(25, 135, 84);
+  color: white;
+  padding: 10px 12px;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+.empty-cart-message {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 5px;
+}
